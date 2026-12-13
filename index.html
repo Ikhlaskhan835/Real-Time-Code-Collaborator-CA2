@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real Time Code Collaborator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Real Time Code Collaborator</h1>
+    <p>Code Institute, Ireland</p>
+
+    <section id="login">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button id="loginBtn">Login</button>
+    </section>
+
+    <section id="workspace" hidden>
+        <input id="projectName" placeholder="Project name">
+        <button id="createBtn">Create Project</button>
+
+        <h2>Saved Projects</h2>
+        <select id="projects"></select>
+
+        <h2>Code Editor</h2>
+        <textarea id="editor" rows="20" cols="80"></textarea>
+
+        <button id="saveBtn">Save Code</button>
+        <button id="deleteBtn">Delete Project</button>
+        <button id="logoutBtn">Logout</button>
+    </section>
+
+    <p id="status"></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
